@@ -1,0 +1,195 @@
+.bread-crumbs{
+    margin-top: 16px;
+    margin-bottom: 35px;
+}
+.bread-crumbs ul{
+    display: flex;
+    align-items: center;
+}
+.bread-crumbs ul li{
+    font-family: 'Manrope';
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: #8C8C8C;
+    position: relative;
+    white-space: nowrap;
+}
+.bread-crumbs ul li + li{
+    margin-left: 10px;
+    padding-left: 24px;
+}
+.bread-crumbs ul li + li:before{
+    content: "";
+    background-image: url("../img/arrow-sma-cr.svg");
+    background-repeat: no-repeat;
+    width: 14px;
+    height: 7px;
+    position: absolute;
+    top: 5px;
+    left: 0;
+}
+.bread-crumbs ul li a{
+    font-family: 'Manrope';
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: #171717;
+}
+.pages-basket-order{
+    padding-bottom: 120px;
+}
+.pages-basket-order-flex{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-top: 1px solid #171717;
+    border-bottom: 1px solid #171717;
+
+}
+.order-successfully{
+    max-width: 440px;
+    width: 100%;
+    border-right: 1px solid #171717;
+    padding-right: 30px;
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+.order-successfully strong{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.order-successfully>p{
+    margin-top: 15px;
+}
+.order-successfully span{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    text-transform: uppercase;
+    color: #B02929;
+    display: block;
+    margin-top: 9px;
+    margin-bottom: 35px;
+}
+.order-successfully-phone{
+    margin-top: 30px;
+}
+.order-successfully-phone p{
+    margin-bottom: 10px;
+}
+.order-successfully-phone a{
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #171717;
+    margin-top: 5px;
+    display: block;
+    transition: 0.3s;
+}
+.order-successfully-phone a:hover{
+    color: #B02929;
+}
+.order-successfully .btn{
+    margin-top: 30px;
+    max-width: 100%;
+}
+.order-successfully-photo{
+    margin: 30px 0 30px 30px;
+    width: 100%;
+    display: flex;
+}
+@media (max-width: 1299px){
+    .order-successfully {
+        padding-right: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+    .order-successfully span {
+        font-size: 18px;
+        line-height: 24px;
+        margin-bottom: 20px;
+    }
+    .order-successfully-phone {
+        margin-top: 20px;
+    }
+
+    .order-successfully-photo {
+        margin: 30px 0 0 30px;
+    }
+    .order-successfully .btn {
+        margin-top: 20px;
+    }
+}
+@media (max-width: 992px){
+    .pages-basket-order {
+        padding-bottom: 90px;
+    }
+    .pages-basket-order-flex{
+        flex-direction: column-reverse;
+        justify-content: center;
+        padding-bottom: 20px;
+    }
+    .order-successfully-photo {
+        margin: 20px auto 0;
+        max-width: 440px;
+        width: 100%;
+    }
+    .order-successfully {
+        padding: 0;
+        margin: 20px auto 0;
+        border-right: unset;
+    }
+}
+@media (max-width: 767px){
+    .bread-crumbs{
+        overflow: scroll;
+    }
+    .bread-crumbs::-webkit-scrollbar {
+        width: 3px;
+        height: 3px;
+        border-radius: 100px;
+        background-color: unset;
+
+    }
+    .bread-crumbs::-webkit-scrollbar-thumb {
+        width: 3px;
+        background: unset;
+        -webkit-border-radius: 8px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    .bread-crumbs ul{
+        width: max-content;
+    }
+
+}
+@media (max-width: 576px){
+    .bread-crumbs {
+        margin-top: 14px;
+        margin-bottom: 20px;
+    }
+    .order-successfully {
+        padding-right: 0;
+        padding-top: 20px;
+        padding-bottom: 0;
+        border-right: unset;
+    }
+    .order-successfully strong {
+        font-size: 16px;
+        line-height: 25px;
+    }
+    .order-successfully span {
+        font-size: 16px;
+        line-height: 22px;
+        margin-bottom: 15px;
+    }
+    .pages-basket-order {
+        padding-bottom: 60px;
+    }
+}

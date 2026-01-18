@@ -1,0 +1,363 @@
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35);
+    overflow: auto;
+    -webkit-transform: scaleY(0.01) scaleX(0);
+    -ms-transform: scaleY(0.01) scaleX(0);
+    transform: scaleY(0.01) scaleX(0);
+    -webkit-animation: unfoldIn 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+    animation: unfoldIn 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+.modal.out {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+    -webkit-animation: unfoldOut 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+    animation: unfoldOut 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+@-webkit-keyframes unfoldIn {
+    0% {
+        -webkit-transform: scaleY(0.005) scaleX(0);
+        transform: scaleY(0.005) scaleX(0);
+    }
+    50% {
+        -webkit-transform: scaleY(0.005) scaleX(1);
+        transform: scaleY(0.005) scaleX(1);
+    }
+    100% {
+        -webkit-transform: scaleY(1) scaleX(1);
+        transform: scaleY(1) scaleX(1);
+    }
+}
+@keyframes unfoldIn {
+    0% {
+        -webkit-transform: scaleY(0.005) scaleX(0);
+        transform: scaleY(0.005) scaleX(0);
+    }
+    50% {
+        -webkit-transform: scaleY(0.005) scaleX(1);
+        transform: scaleY(0.005) scaleX(1);
+    }
+    100% {
+        -webkit-transform: scaleY(1) scaleX(1);
+        transform: scaleY(1) scaleX(1);
+    }
+}
+@-webkit-keyframes unfoldOut {
+    0% {
+        -webkit-transform: scaleY(1) scaleX(1);
+        transform: scaleY(1) scaleX(1);
+    }
+    50% {
+        -webkit-transform: scaleY(0.005) scaleX(1);
+        transform: scaleY(0.005) scaleX(1);
+    }
+    100% {
+        -webkit-transform: scaleY(0.005) scaleX(0);
+        transform: scaleY(0.005) scaleX(0);
+    }
+}
+@keyframes unfoldOut {
+    0% {
+        -webkit-transform: scaleY(1) scaleX(1);
+        transform: scaleY(1) scaleX(1);
+    }
+    50% {
+        -webkit-transform: scaleY(0.005) scaleX(1);
+        transform: scaleY(0.005) scaleX(1);
+    }
+    100% {
+        -webkit-transform: scaleY(0.005) scaleX(0);
+        transform: scaleY(0.005) scaleX(0);
+    }
+}
+.modal-content {
+    width: 100%;
+    height: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-animation: zoomIn 1s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+    animation: zoomIn 1s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+}
+@-webkit-keyframes zoomIn {
+    0% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+@keyframes zoomIn {
+    0% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+.close{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transform: rotate(-45deg);
+    z-index: 99;
+}
+.close:before,
+.close:after{
+    content: "";
+    position: absolute;
+    background-color: #000000;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    right: 0;
+    margin: auto;
+}
+.close:before{
+    width: 100%;
+    height: 1px;
+}
+.close:after{
+    width: 1px;
+    height: 100%;
+}
+.modal-registration{
+    max-width: 470px;
+    width: 100%;
+    background: #FFFFFF;
+    padding: 35px 30px 30px;
+    position: relative;
+}
+.thanks-for-appl-wi{
+    max-width: 515px;
+    width: 100%;
+}
+.thanks-for-application {
+    width: 100%;
+}
+.thanks-for-application h2{
+    padding-bottom: 20px;
+    border-bottom: 1px solid #171717;
+}
+.thanks-for-application>p{
+    margin: 15px 0;
+}
+.for-applic>p{
+    margin: 30px 0 50px;
+}
+.thanks-for-application  .leave-feedback{
+    max-width: 100%;
+}
+.thanks-for-application>strong{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #171717;
+    display: block;
+    margin-top: 15px;
+}
+.thanks-for-application button{
+    max-width: 100%;
+    margin-top: 20px;
+}
+.thanks-for-application .need-consultation-inp {
+    width: 100%;
+    margin-bottom: 15px;
+}
+.marg-p-for-pop>p{
+    margin-bottom: 30px;
+}
+.thanks-for-application h2 {
+    line-height: 54px;
+}
+.always-change-password p span{
+    font-family: 'Manrope';
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 24px;
+    color: #B02929;
+}
+.always-change-password>p + p{
+    max-width: 420px;
+}
+.always-change-password .leave-feedback{
+    margin-top: 30px;
+}
+.silver-for-btn button{
+    background: #8C8C8C;
+}
+.reg-site-pad>p{
+    margin-bottom: 30px;
+}
+.reg-site-pad p a{
+    font-family: 'Manrope';
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 24px;
+    color: #B02929;
+}
+.thanks-for-application .be-first-checkbox {
+    margin-top: 20px;
+}
+.forgot-your-password{
+    display: block;
+    margin-top: 23px;
+    font-family: 'Manrope';
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: #B02929;
+}
+.vxod-acc h2{
+    margin-bottom: 30px;
+}
+.dell-line-pop h2{
+    border-bottom: unset;
+    padding-bottom: 0;
+    margin-bottom: 30px;
+}
+.buy-one-click-flex{
+    display: flex;
+    margin-top: 30px;
+}
+.buy-one-click-pr{
+    max-width: 277px;
+    width: 100%;
+    border: 1px solid #171717;
+    padding: 21px;
+    position: relative;
+}
+.buy-one-click-pr .card-for-bask-photo {
+    height: 151px;
+}
+.buy-one-click{
+    max-width: 706px;
+    width: 100%;
+}
+.buy-one-click-photo{
+    display: flex;
+}
+.contact-det{
+    max-width: 339px;
+    width: 100%;
+    margin-left: 30px;
+}
+.contact-det strong{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+    margin-bottom: 25px;
+    display: block;
+}
+.thanks-for-application .first-leave-rev-star {
+    margin-top: 15px;
+}
+.click-err-sxal{
+    position: relative;
+}
+
+.click-err-sxal p{
+    position: absolute;
+    top: -12px;
+    left: 16px;
+    font-size: 12px;
+    line-height: 24px;
+    color: #B02929;
+    font-weight: normal;
+    background: #FFFFFF;
+    padding: 2px 4px;
+    z-index: 8;
+}
+.modal-content .click-err-sxal label input{
+    border: 1px solid #B02929;
+}
+
+@media (max-width: 766px){
+    .buy-one-click-flex {
+        margin-top: 30px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-det {
+        max-width: 420px;
+        margin-left: 0;
+        margin-top: 25px;
+    }
+    .buy-one-click {
+        max-width: 435px;
+    }
+    .modal-content{
+        height: max-content;
+        overflow-y: scroll;
+    }
+    .modal-content::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+        background: unset;
+    }
+    .modal-content::-webkit-scrollbar-thumb {
+        width: 0;
+        background: unset;
+        cursor: pointer;
+    }
+}
+
+@media (max-width: 575px){
+    .thanks-for-application h2 {
+        line-height: 32px;
+    }
+    .modal-registration {
+        padding: 30px 15px 20px;
+    }
+    .marg-p-for-pop>p {
+        margin-bottom: 20px;
+    }
+    .thanks-for-application>p {
+        margin: 10px 0;
+    }
+    .for-applic>p {
+        margin: 20px 0 30px;
+    }
+    .modal-registration  .first-leave-rev-star strong {
+        font-size: 32px;
+        line-height: 36px;
+    }
+    .close {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        width: 16px;
+        height: 16px;
+    }
+    .buy-one-click-pr {
+        padding: 15px;
+    }
+}

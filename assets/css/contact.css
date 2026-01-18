@@ -1,0 +1,288 @@
+.pages-contact-main{
+    margin-bottom: 120px;
+}
+.pages-contact-flex{
+    margin-top: 20px;
+    display: flex;
+    border-top: 1px solid #171717;
+    border-bottom: 1px solid #171717;
+
+}
+.pages-contact-info{
+    max-width: 440px;
+    width: 100%;
+    padding: 30px 30px 30px 0;
+    border-right: 1px solid #171717;
+}
+.pages-contact-vrem{
+    display: flex;
+    align-items: flex-start;
+}
+.pages-contact-phone + .pages-contact-phone{
+    margin-left: 71px;
+}
+.pages-contact-phone p{
+    margin-bottom: 14px;
+}
+.pages-contact-phone a, .pages-contact-phone strong{
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #171717;
+    display: block;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+.pages-contact-phone a:hover, .pages-contact-mail a:hover{
+    color: #B02929;
+}
+.pages-contact-mail{
+    margin-top: 30px;
+}
+.pages-contact-mail a{
+    margin-top: 15px;
+    display: block;
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #171717;
+    transition: 0.3s;
+
+}
+.we-social-networks{
+    margin-top: 25px;
+}
+.social-networks-href{
+    margin-top: 15px;
+    max-width: 205px;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    border: 1px solid #171717;
+    transition: 0.3s;
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 25px;
+    color: #171717;
+}
+.we-social-networks-icon{
+    width: 48px;
+    border-right: 1px solid #171717;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    transition: 0.3s;
+
+}
+.social-networks-href span{
+    width: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.social-networks-href:hover .we-social-networks-icon svg path{
+    fill: #FFFFFF;
+}
+.social-networks-href:hover{
+    background: #B02929;
+    border: 1px solid #B02929;
+    color: #FFFFFF;
+}
+.social-networks-href:hover .we-social-networks-icon{
+    border-right: 1px solid #FFFFFF;
+}
+.need-consultation{
+    padding: 30px 0 30px 30px;
+    width: 100%;
+}
+.need-consultation strong{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.need-consultation>p{
+    margin-top: 15px;
+}
+.need-consultation-form{
+    margin-top: 30px;
+    width: 100%;
+}
+.need-consultation-flex{
+    display: flex;
+    align-items: flex-start;
+}
+.need-consultation-cnt{
+    max-width: 440px;
+    width: 100%;
+}
+.need-consultation-cnt + .need-consultation-cnt{
+    margin-left: 30px;
+}
+.need-consultation-inp{
+    width: 100%;
+    margin-bottom: 15px;
+}
+.need-consultation-inp label{
+    display: flex;
+}
+.need-consultation-inp label input{
+    width: 100%;
+    height: 64px;
+    padding: 2px 5px 5px 20px;
+    border: 1px solid #171717;
+    background: unset;
+    font-family: 'Manrope';
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 24px;
+    color: #171717;
+}
+.need-consultation-inp label input::placeholder{
+    color: #8C8C8C;
+    font-family: 'Manrope';
+}
+
+.need-consultation-textarea{
+    width: 100%;
+}
+.need-consultation-textarea label{
+    display: flex;
+}
+.need-consultation-textarea label textarea{
+    width: 100%;
+    height: 147px;
+    padding: 20px;
+    border: 1px solid #171717;
+    background: unset;
+    font-family: 'Manrope';
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 24px;
+    color: #171717;
+}
+.need-consultation-textarea label textarea::placeholder{
+    color: #8C8C8C;
+    font-family: 'Manrope';
+}
+.need-consultation-cnt button{
+    margin-top: 20px;
+    max-width: 100%;
+}
+.be-first-checkbox{
+    margin-top: 16px;
+}
+.checkcontainer{
+    cursor: pointer;
+}
+.be-first-checkbox .checkcontainer {
+    padding-left: 25px;
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.be-first-checkbox .checkcontainer p{
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    text-transform: uppercase;
+    color: #8C8C8C;
+}
+
+.be-first-checkbox .checkcontainer input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+}
+.be-first-checkbox .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 14px;
+    width: 14px;
+    border: 1px solid #171717;
+
+}
+
+.be-first-checkbox .checkcontainer .checkmark:after {
+    left: 1px;
+    top: 1px;
+    width: 10px;
+    height: 10px;
+    border: unset;
+    border-width: unset;
+    transform: unset;
+    background: #B02929;
+}
+.be-first-checkbox .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+.be-first-checkbox .checkcontainer input:checked ~ .checkmark:after {
+    display: block;
+}
+
+@media (max-width: 1200px){
+    .pages-contact-info {
+        max-width: 325px;
+        padding: 30px 20px 30px 0;
+    }
+    .pages-contact-phone + .pages-contact-phone {
+        margin-left: 24px;
+    }
+    .need-consultation {
+        padding: 30px 0 30px 20px;
+    }
+    .need-consultation-cnt + .need-consultation-cnt {
+        margin-left: 20px;
+    }
+
+}
+@media (max-width: 991px){
+    .pages-contact-flex{
+        flex-direction: column;
+    }
+    .need-consultation {
+        padding: 20px 0 20px 0px;
+    }
+    .pages-contact-info {
+        max-width: 100%;
+        border-right: unset;
+        padding: 20px 20px 20px 0;
+    }
+}
+@media (max-width: 767px){
+    .need-consultation-flex {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .need-consultation-cnt + .need-consultation-cnt {
+        margin-left: 0;
+    }
+}
+@media (max-width: 575px){
+    .pages-contact-vrem{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .pages-contact-phone + .pages-contact-phone {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    .need-consultation-textarea label textarea {
+        height: 160px;
+    }
+}

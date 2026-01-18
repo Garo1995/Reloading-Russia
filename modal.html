@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .modal-reg .open_modal {
+        background: #B02929;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 27px;
+        text-transform: uppercase;
+        color: #FFFFFF;
+        padding: 10px;
+        margin-top: 20px;
+    }
+</style>
+<body>
+
+<header>
+
+</header>
+
+<div class="modal-reg">
+    <button data-val="modal" class="open_modal">спасибо за вашу заявку</button>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration thanks-for-appl-wi">
+                <div class="close"></div>
+                <div class="thanks-for-application for-applic">
+                    <h2>спасибо за вашу заявку</h2>
+                    <p>Наш менеджер свяжется с Вами в ближайшее время</p>
+                    <a href="#" class="leave-feedback">вернуться на главную</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal2" class="open_modal">перезвоните мне</button>
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="thanks-for-application marg-p-for-pop">
+                    <h2>перезвоните мне</h2>
+                    <strong>Есть вопросы?</strong>
+                    <p>Оставьте свои контакты, и мы свяжемся с Вами
+                        в ближайшее время</p>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Ваше имя">
+                        </label>
+                    </div>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Ваш телефон" pattern="\+7 \(\d{3}\)-\d{2}-\d{2}-\d{2}"
+                                   class="phone" maxlength="18">
+                        </label>
+                    </div>
+                    <div class="be-first-checkbox">
+                        <label class="checkcontainer">
+                            <p>Я согласен на ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ</p>
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+                    <button class="btn">заказать звонок</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal3" class="open_modal">восстановление пароля</button>
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="thanks-for-application always-change-password">
+                    <h2>восстановление пароля</h2>
+                    <p>На вашу почту было отправлено письмо
+                        c инструкцией по восставноалению пароля.</p>
+                    <p>
+                        Вы можете всегда изменить пароль в <span>личном кабинете</span>.
+                    </p>
+                    <a href="#" class="leave-feedback">вернуться на главную</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal4" class="open_modal">восстановить</button>
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration silver-for-btn">
+                <div class="close"></div>
+                <div class="thanks-for-application marg-p-for-pop">
+                    <h2>восстановление пароля</h2>
+                    <strong>Забыли пароль?</strong>
+                    <p>Введите в поле адрес электронной почтый, который Вы указали при регистрации</p>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Email">
+                        </label>
+                    </div>
+                    <button class="btn">восстановить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal5" class="open_modal">Регистрация</button>
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration silver-for-btn">
+                <div class="close"></div>
+                <div class="thanks-for-application reg-site-pad">
+                    <h2>Регистрация</h2>
+                    <p>Для того что бы оставлять отзывы и пользоваться всеми функциями сайта,
+                        Вам необходимо <a href="#">зарегистрироваться</a> либо <a href="#">войти</a> в аккаунт.</p>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Email">
+                        </label>
+                    </div>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Пароль">
+                        </label>
+                    </div>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Повторите пароль">
+                        </label>
+                    </div>
+                    <div class="be-first-checkbox">
+                        <label class="checkcontainer">
+                            <p>Я согласен на ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ</p>
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+                    <button class="btn">регистрация</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal6" class="open_modal">вход в аккаунт</button>
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration vxod-acc">
+                <div class="close"></div>
+                <div class="thanks-for-application reg-site-pad">
+                    <h2>вход в аккаунт</h2>
+                    <div class="need-consultation-inp click-err-sxal">
+                        <p>Введен неверный E-mail</p>
+                        <label>
+                            <input type="text" placeholder="Email">
+                        </label>
+                    </div>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Пароль">
+                        </label>
+                    </div>
+                    <button class="btn">войти</button>
+                    <a href="#" class="forgot-your-password">Забыли пароль?</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal7" class="open_modal">в аккаунт</button>
+    <div id="modal7" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration vxod-acc">
+                <div class="close"></div>
+                <div class="thanks-for-application reg-site-pad">
+                    <h2>вход в аккаунт</h2>
+                    <strong>Введите данные</strong>
+                    <p>Для того что бы оставлять отзывы и пользоваться всеми функциями сайта,
+                        Вам необходимо <a href="#">зарегистрироваться</a> либо <a href="#">войти</a> в аккаунт.</p>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Email">
+                        </label>
+                    </div>
+                    <div class="need-consultation-inp">
+                        <label>
+                            <input type="text" placeholder="Пароль">
+                        </label>
+                    </div>
+                    <button class="btn">войти</button>
+                    <a href="#" class="forgot-your-password">Забыли пароль?</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal-reg">
+    <button data-val="modal8" class="open_modal">удален из избранного</button>
+    <div id="modal8" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="thanks-for-application dell-line-pop">
+                    <h2>удален из избранного</h2>
+                    <a href="#" class="leave-feedback">вернуться в каталог</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal9" class="open_modal">добавлен в избранное</button>
+    <div id="modal9" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="thanks-for-application dell-line-pop">
+                    <h2>добавлен в избранное</h2>
+                    <a href="#" class="leave-feedback">вернуться в каталог</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal10" class="open_modal">отзыв</button>
+    <div id="modal10" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration always-change-password">
+                <div class="close"></div>
+                <div class="thanks-for-application">
+                    <h2>отзыв</h2>
+                    <strong>Ваш отзыв на рассмотрении</strong>
+                    <p>
+                        Спасибо за Ваш отзыв, он будет опубликован после проверки модератором
+                    </p>
+                    <a href="#" class="leave-feedback">вернуться к товару</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal-reg">
+    <button data-val="modal11" class="open_modal">спасибо за вашу заявку</button>
+    <div id="modal11" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration always-change-password">
+                <div class="close"></div>
+                <div class="thanks-for-application">
+                    <h2>спасибо за вашу заявку</h2>
+                    <p>
+                        Мы приняли заявку на товар, скоро с Вами свяжется наш менеджер, чтобы уточнить детали заказа
+                    </p>
+                    <a href="#" class="leave-feedback">вернуться в каталог</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal12" class="open_modal">купить в один клик</button>
+    <div id="modal12" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration buy-one-click">
+                <div class="close"></div>
+                <div class="thanks-for-application">
+                    <h2>купить в один клик</h2>
+                    <div class="buy-one-click-flex">
+                        <div class="buy-one-click-pr">
+                            <span class="aps-skids">-20%</span>
+                            <div class="buy-one-click-photo">
+                                <img src="assets/img/Rectangl29.png" alt="">
+                            </div>
+                            <div class="card-for-bask-name">
+                                <a href="#">
+                                    Сумка-кобура для пинпотера Sphinx 02 с функцией Magnetic RH
+                                </a>
+                                <div class="card-for-bask-price">
+                                    <strong class="col-red">9 900 ₽</strong>
+                                    <del>12 900 ₽</del>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-det">
+                            <strong>КОНТАКТНЫЕ ДАННЫЕ</strong>
+                            <div class="need-consultation-inp">
+                                <label>
+                                    <input type="text" placeholder="Ваше имя">
+                                </label>
+                            </div>
+                            <div class="need-consultation-inp">
+                                <label>
+                                    <input type="text" placeholder="Ваш телефон"
+                                           pattern="\+7 \(\d{3}\)-\d{2}-\d{2}-\d{2}" class="phone" maxlength="18">
+                                </label>
+                            </div>
+                            <div class="be-first-checkbox">
+                                <label class="checkcontainer">
+                                    <p>Я согласен на ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ</p>
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                            <button class="btn">купить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal13" class="open_modal">отзыв</button>
+    <div id="modal13" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="thanks-for-application">
+                    <h2>отзыв</h2>
+                    <strong>осавьте ваш о товаре</strong>
+                    <p>Ваша оценка</p>
+                    <div class="first-leave-rev-star P-modal-stars">
+                        <ul>
+                            <li class="revise-stars-scr" data-star-icon="1" onclick="starsModal.changeStar(0)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <g clip-path="url(#clip0_13_940)">
+                                        <path d="M15.1815 6.05077L15.1816 6.05079C15.3207 6.06337 15.4389 6.15736 15.4825 6.29143C15.5262 6.42644 15.4857 6.57228 15.3803 6.66482C15.3803 6.66486 15.3803 6.66489 15.3802 6.66493L11.8889 9.72627L11.6651 9.92257L11.731 10.2129L12.7603 14.7464C12.7603 14.7465 12.7603 14.7465 12.7604 14.7466C12.7917 14.8857 12.7378 15.0271 12.6244 15.1091L12.624 15.1094C12.5101 15.1919 12.3591 15.1985 12.2385 15.1266C12.2385 15.1265 12.2384 15.1265 12.2384 15.1265L8.25653 12.7452L7.99992 12.5917L7.74331 12.7451L3.76057 15.1265L3.76043 15.1266C3.70479 15.1599 3.643 15.1763 3.58112 15.1763C3.50872 15.1763 3.43746 15.1542 3.37637 15.1098L3.37537 15.1091C3.26202 15.0271 3.20806 14.8857 3.23944 14.7466C3.23945 14.7465 3.23946 14.7465 3.23947 14.7464L4.26879 10.2129L4.33471 9.92257L4.11085 9.72627L0.619493 6.66485C0.619481 6.66484 0.619469 6.66483 0.619457 6.66482C0.514136 6.57243 0.47369 6.42613 0.517074 6.29198C0.561308 6.15768 0.679639 6.06373 0.818637 6.05074C0.818772 6.05073 0.818907 6.05072 0.819041 6.05071L5.43776 5.63146L5.73509 5.60447L5.85237 5.3299L7.67772 1.05639L7.67782 1.05615C7.73313 0.92647 7.8589 0.843384 7.9999 0.843384C8.14047 0.843384 8.26673 0.926144 8.323 1.05683C8.32306 1.05696 8.32311 1.05709 8.32317 1.05721L10.1482 5.3299L10.2654 5.60446L10.5628 5.63146L15.1815 6.05077Z" stroke="#171717"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_13_940">
+                                            <rect width="16" height="16" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </li>
+                            <li class="revise-stars-scr" data-star-icon="2" onclick="starsModal.changeStar(1)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <g clip-path="url(#clip0_13_940)">
+                                        <path d="M15.1815 6.05077L15.1816 6.05079C15.3207 6.06337 15.4389 6.15736 15.4825 6.29143C15.5262 6.42644 15.4857 6.57228 15.3803 6.66482C15.3803 6.66486 15.3803 6.66489 15.3802 6.66493L11.8889 9.72627L11.6651 9.92257L11.731 10.2129L12.7603 14.7464C12.7603 14.7465 12.7603 14.7465 12.7604 14.7466C12.7917 14.8857 12.7378 15.0271 12.6244 15.1091L12.624 15.1094C12.5101 15.1919 12.3591 15.1985 12.2385 15.1266C12.2385 15.1265 12.2384 15.1265 12.2384 15.1265L8.25653 12.7452L7.99992 12.5917L7.74331 12.7451L3.76057 15.1265L3.76043 15.1266C3.70479 15.1599 3.643 15.1763 3.58112 15.1763C3.50872 15.1763 3.43746 15.1542 3.37637 15.1098L3.37537 15.1091C3.26202 15.0271 3.20806 14.8857 3.23944 14.7466C3.23945 14.7465 3.23946 14.7465 3.23947 14.7464L4.26879 10.2129L4.33471 9.92257L4.11085 9.72627L0.619493 6.66485C0.619481 6.66484 0.619469 6.66483 0.619457 6.66482C0.514136 6.57243 0.47369 6.42613 0.517074 6.29198C0.561308 6.15768 0.679639 6.06373 0.818637 6.05074C0.818772 6.05073 0.818907 6.05072 0.819041 6.05071L5.43776 5.63146L5.73509 5.60447L5.85237 5.3299L7.67772 1.05639L7.67782 1.05615C7.73313 0.92647 7.8589 0.843384 7.9999 0.843384C8.14047 0.843384 8.26673 0.926144 8.323 1.05683C8.32306 1.05696 8.32311 1.05709 8.32317 1.05721L10.1482 5.3299L10.2654 5.60446L10.5628 5.63146L15.1815 6.05077Z" stroke="#171717"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_13_940">
+                                            <rect width="16" height="16" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </li>
+                            <li class="revise-stars-scr" data-star-icon="3" onclick="starsModal.changeStar(2)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <g clip-path="url(#clip0_13_940)">
+                                        <path d="M15.1815 6.05077L15.1816 6.05079C15.3207 6.06337 15.4389 6.15736 15.4825 6.29143C15.5262 6.42644 15.4857 6.57228 15.3803 6.66482C15.3803 6.66486 15.3803 6.66489 15.3802 6.66493L11.8889 9.72627L11.6651 9.92257L11.731 10.2129L12.7603 14.7464C12.7603 14.7465 12.7603 14.7465 12.7604 14.7466C12.7917 14.8857 12.7378 15.0271 12.6244 15.1091L12.624 15.1094C12.5101 15.1919 12.3591 15.1985 12.2385 15.1266C12.2385 15.1265 12.2384 15.1265 12.2384 15.1265L8.25653 12.7452L7.99992 12.5917L7.74331 12.7451L3.76057 15.1265L3.76043 15.1266C3.70479 15.1599 3.643 15.1763 3.58112 15.1763C3.50872 15.1763 3.43746 15.1542 3.37637 15.1098L3.37537 15.1091C3.26202 15.0271 3.20806 14.8857 3.23944 14.7466C3.23945 14.7465 3.23946 14.7465 3.23947 14.7464L4.26879 10.2129L4.33471 9.92257L4.11085 9.72627L0.619493 6.66485C0.619481 6.66484 0.619469 6.66483 0.619457 6.66482C0.514136 6.57243 0.47369 6.42613 0.517074 6.29198C0.561308 6.15768 0.679639 6.06373 0.818637 6.05074C0.818772 6.05073 0.818907 6.05072 0.819041 6.05071L5.43776 5.63146L5.73509 5.60447L5.85237 5.3299L7.67772 1.05639L7.67782 1.05615C7.73313 0.92647 7.8589 0.843384 7.9999 0.843384C8.14047 0.843384 8.26673 0.926144 8.323 1.05683C8.32306 1.05696 8.32311 1.05709 8.32317 1.05721L10.1482 5.3299L10.2654 5.60446L10.5628 5.63146L15.1815 6.05077Z" stroke="#171717"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_13_940">
+                                            <rect width="16" height="16" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </li>
+                            <li class="revise-stars-scr" data-star-icon="4" onclick="starsModal.changeStar(3)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <g clip-path="url(#clip0_13_940)">
+                                        <path d="M15.1815 6.05077L15.1816 6.05079C15.3207 6.06337 15.4389 6.15736 15.4825 6.29143C15.5262 6.42644 15.4857 6.57228 15.3803 6.66482C15.3803 6.66486 15.3803 6.66489 15.3802 6.66493L11.8889 9.72627L11.6651 9.92257L11.731 10.2129L12.7603 14.7464C12.7603 14.7465 12.7603 14.7465 12.7604 14.7466C12.7917 14.8857 12.7378 15.0271 12.6244 15.1091L12.624 15.1094C12.5101 15.1919 12.3591 15.1985 12.2385 15.1266C12.2385 15.1265 12.2384 15.1265 12.2384 15.1265L8.25653 12.7452L7.99992 12.5917L7.74331 12.7451L3.76057 15.1265L3.76043 15.1266C3.70479 15.1599 3.643 15.1763 3.58112 15.1763C3.50872 15.1763 3.43746 15.1542 3.37637 15.1098L3.37537 15.1091C3.26202 15.0271 3.20806 14.8857 3.23944 14.7466C3.23945 14.7465 3.23946 14.7465 3.23947 14.7464L4.26879 10.2129L4.33471 9.92257L4.11085 9.72627L0.619493 6.66485C0.619481 6.66484 0.619469 6.66483 0.619457 6.66482C0.514136 6.57243 0.47369 6.42613 0.517074 6.29198C0.561308 6.15768 0.679639 6.06373 0.818637 6.05074C0.818772 6.05073 0.818907 6.05072 0.819041 6.05071L5.43776 5.63146L5.73509 5.60447L5.85237 5.3299L7.67772 1.05639L7.67782 1.05615C7.73313 0.92647 7.8589 0.843384 7.9999 0.843384C8.14047 0.843384 8.26673 0.926144 8.323 1.05683C8.32306 1.05696 8.32311 1.05709 8.32317 1.05721L10.1482 5.3299L10.2654 5.60446L10.5628 5.63146L15.1815 6.05077Z" stroke="#171717"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_13_940">
+                                            <rect width="16" height="16" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </li>
+                            <li class="revise-stars-scr" data-star-icon="5" onclick="starsModal.changeStar(4)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <g clip-path="url(#clip0_13_940)">
+                                        <path d="M15.1815 6.05077L15.1816 6.05079C15.3207 6.06337 15.4389 6.15736 15.4825 6.29143C15.5262 6.42644 15.4857 6.57228 15.3803 6.66482C15.3803 6.66486 15.3803 6.66489 15.3802 6.66493L11.8889 9.72627L11.6651 9.92257L11.731 10.2129L12.7603 14.7464C12.7603 14.7465 12.7603 14.7465 12.7604 14.7466C12.7917 14.8857 12.7378 15.0271 12.6244 15.1091L12.624 15.1094C12.5101 15.1919 12.3591 15.1985 12.2385 15.1266C12.2385 15.1265 12.2384 15.1265 12.2384 15.1265L8.25653 12.7452L7.99992 12.5917L7.74331 12.7451L3.76057 15.1265L3.76043 15.1266C3.70479 15.1599 3.643 15.1763 3.58112 15.1763C3.50872 15.1763 3.43746 15.1542 3.37637 15.1098L3.37537 15.1091C3.26202 15.0271 3.20806 14.8857 3.23944 14.7466C3.23945 14.7465 3.23946 14.7465 3.23947 14.7464L4.26879 10.2129L4.33471 9.92257L4.11085 9.72627L0.619493 6.66485C0.619481 6.66484 0.619469 6.66483 0.619457 6.66482C0.514136 6.57243 0.47369 6.42613 0.517074 6.29198C0.561308 6.15768 0.679639 6.06373 0.818637 6.05074C0.818772 6.05073 0.818907 6.05072 0.819041 6.05071L5.43776 5.63146L5.73509 5.60447L5.85237 5.3299L7.67772 1.05639L7.67782 1.05615C7.73313 0.92647 7.8589 0.843384 7.9999 0.843384C8.14047 0.843384 8.26673 0.926144 8.323 1.05683C8.32306 1.05696 8.32311 1.05709 8.32317 1.05721L10.1482 5.3299L10.2654 5.60446L10.5628 5.63146L15.1815 6.05077Z" stroke="#171717"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_13_940">
+                                            <rect width="16" height="16" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </li>
+                        </ul>
+                        <strong class="P-star-value"></strong>
+                    </div>
+                    <div class="need-consultation-textarea">
+                        <label>
+                            <textarea placeholder="Текст отзыва"></textarea>
+                        </label>
+                    </div>
+                    <button class="btn">Оставить отзыв</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal-reg">
+    <button data-val="modal14" class="open_modal">Данные успешно изменены</button>
+    <div id="modal14" class="modal">
+        <div class="modal-content">
+            <div class="modal-registration">
+                <div class="close"></div>
+                <div class="thanks-for-application dell-line-pop">
+                    <h2>Данные успешно изменены</h2>
+                    <a href="#" class="leave-feedback">вернуться в личный кабинет</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/js/jquery-3.2.1.min.js"></script>
+<script src="assets/js/jquery.fancybox.js"></script>
+<script src="assets/js/nouislider.min.js"></script>
+<script src="assets/js/jquery.magnific-popup.min.js"></script>
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/jquery.mask.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

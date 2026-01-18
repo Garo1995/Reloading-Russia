@@ -1,0 +1,234 @@
+footer{
+    background: #171717;
+}
+.footer-main{
+    padding: 60px 0 23px;
+}
+.footer-flex{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-bottom: 60px;
+}
+.footer-contact{
+    max-width: 314px;
+    width: 100%;
+}
+.footer-logo{
+    max-width: 176px;
+    width: 100%;
+    display: flex;
+}
+.footer-logo svg path{
+    fill: #FFFFFF;
+}
+.footer-contact-phone{
+    margin-top: 30px;
+}
+.footer-contact-phone p{
+    font-size: 14px;
+    color: #8C8C8C;
+}
+.footer-phone-number{
+    display: flex;
+    align-items: center;
+    margin-top: 3px;
+}
+.footer-phone-number a{
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+.footer-phone-number a:hover{
+    color: #B02929;
+}
+.footer-phone-number a + a{
+    margin-left: 30px;
+}
+.time-work-end-data{
+    margin-top: 19px;
+}
+.time-work-end-data p{
+    font-size: 14px;
+    line-height: 24px;
+    color: #8C8C8C;
+}
+.time-work-end-data span{
+    font-weight: normal;
+    font-size: 15px;
+    line-height: 20px;
+    color: #FFFFFF;
+    display: block;
+    margin-top: 4px;
+    font-family: 'Manrope';
+
+}
+.footer-menu{
+    display: flex;
+    align-items: flex-start;
+    margin-left: 58px;
+    margin-top: -5px;
+}
+.footer-menu ul + ul{
+    margin-left: 60px;
+}
+.footer-menu ul li{
+    margin-top: 15px;
+}
+.footer-menu ul li:first-child{
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.footer-menu ul + ul li:first-child{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.footer-menu ul li a{
+    font-family: 'Manrope';
+    font-weight: bold;
+    font-size: 13px;
+    line-height: 18px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+.footer-menu ul li a:hover{
+    color: #B02929;
+}
+.footer-menu ul li .discounts-and-promotions{
+    color: #B02929;
+
+}
+.Video-about-reloading{
+    max-width: 322px;
+    width: 100%;
+}
+.Video-about-rel-photo{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Video-about-rel-photo .popup-youtube{
+    width: 54px;
+    height: 54px;
+}
+.Video-about-rel-photo .popup-youtube svg{
+    width: 18px;
+    height: 18px;
+}
+.Video-about-reloading p{
+    margin-top: 13px;
+    font-size: 14px;
+    line-height: 19px;
+    color: #FFFFFF;
+}
+.footer-text{
+    padding-top: 19px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: center;
+
+}
+.footer-text p{
+    font-size: 14px;
+    color: #8C8C8C;
+    text-align: center;
+
+}
+@media (max-width: 1400px){
+    .footer-menu ul + ul {
+        margin-left: 60px;
+    }
+}
+@media (max-width: 1299px){
+    .footer-menu ul + ul {
+        margin-left: 30px;
+    }
+    .footer-phone-number {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .footer-phone-number a + a {
+        margin-left: 0;
+        margin-top: 4px;
+    }
+    .footer-flex {
+        padding-bottom: 50px;
+    }
+}
+@media (max-width: 1199px){
+    .footer-contact {
+        max-width: 195px;
+    }
+    .Video-about-reloading {
+        max-width: 280px;
+    }
+    .footer-menu ul + ul {
+        margin-left: 20px;
+    }
+
+    .footer-menu ul li {
+        margin-top: 18px;
+    }
+    .footer-menu {
+        margin-left: 0;
+        margin-top: 0;
+    }
+}
+@media (max-width: 991px){
+    .footer-flex {
+        padding-bottom: 50px;
+        flex-wrap: wrap;
+    }
+    .Video-about-reloading {
+        max-width: 320px;
+        margin-top: 30px;
+    }
+}
+@media (max-width: 767px){
+    .Video-about-reloading{
+        display: none;
+    }
+    .footer-flex {
+        padding-bottom: 30px;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-phone-number {
+        flex-direction: column;
+    }
+    .footer-contact-phone {
+        margin-top: 20px;
+    }
+    .footer-main {
+        padding: 40px 0 23px;
+    }
+    .footer-contact-phone p{
+        display: none;
+    }
+    .footer-menu {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        margin-top: 25px;
+    }
+    .footer-menu ul + ul {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+    .footer-menu ul li {
+        margin-top: 12px;
+    }
+    .footer-phone-number {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+}

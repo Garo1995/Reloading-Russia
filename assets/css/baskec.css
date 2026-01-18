@@ -1,0 +1,407 @@
+.add-catalog-for-shop{
+    margin-left: 105px;
+}
+.add-catalog-val-count{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 105px;
+    height: 40px;
+    background: #FFFFFF;
+    border: 1px solid #171717;
+}
+.add-catalog-val-count label{
+    display: flex;
+    width: 35px;
+}
+.catalog-count-value{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 33px;
+    text-transform: uppercase;
+    color: #171717;
+    margin: 0 5px;
+    text-align: center;
+    width: 100%;
+}
+.increment, .decrement{
+    cursor: pointer;
+}
+.decrement {
+    cursor: pointer;
+    -webkit-transition: 0.3s;
+    -o-transition: 0.3s;
+    transition: 0.3s;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 14px;
+    height: 14px;
+}
+.decrement:before{
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 2px;
+    background: #8C8C8C;
+}
+.decrement:hover:before{
+    background: #B02929;
+}
+
+.pages-basket .purchase-history-price {
+    margin-left: 219px;
+    margin-top: -29px;
+
+}
+.pages-basket .marg-for-mob-pers{
+    margin-left: 129px;
+    margin-top: -10px;
+}
+.pages-basket .purchase-history-fr-flex {
+    border-top: 1px solid #171717;
+    padding: 15px 0 14px;
+}
+.pages-basket .need-consultation-inp {
+    margin-bottom: 30px;
+}
+.pages-favorites-close {
+    display: flex;
+     margin-left: 0;
+    position: absolute;
+    right: 21px;
+    top: 76px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.pages-favorites-close:hover svg path{
+    stroke: #B02929;
+}
+.pages-basket .click-log-out {
+    margin-top: 33px;
+}
+.purchase-history-price .purchase-history-price {
+    margin-left: 175px;
+}
+.basket-con-details{
+    display: flex;
+    border-bottom: 1px solid #171717;
+}
+.contact-details{
+    max-width: 450px;
+    width: 100%;
+    padding: 30px 30px 30px 0;
+}
+.contact-details strong{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+    display: block;
+    margin-bottom: 30px;
+}
+.payment-method{
+    padding: 30px;
+    border-left: 1px solid #171717;
+    border-right: 1px solid #171717;
+    max-width: 480px;
+    width: 100%;
+}
+.payment-method strong{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+    display: block;
+    margin-bottom: 25px;
+}
+.payment-method .spos-dast {
+    margin-bottom: 18px;
+    margin-top: 29px;
+}
+.payment-method .checkcontainer p {
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 19px;
+    text-transform: uppercase;
+    color: #171717;
+
+}
+.payment-method .checkmark {
+    top: 3px;
+}
+.payment-method .checkcontainer {
+    padding-left: 21px;
+}
+.payment-method .checkcontainer .checkmark:after {
+    left: 1px;
+    top: 1px;
+    width: 10px;
+    height: 10px;
+    border: unset;
+    border-width: unset;
+    transform: unset;
+    background: #B02929;
+}
+.payment-method .checkcontainer input:checked ~ .checkmark {
+    background: unset;
+    border: 1px solid #171717;
+}
+
+.payment-method-inps {
+    display: flex;
+    flex-wrap: wrap;
+}
+.payment-method-inps .need-consultation-inp {
+    margin-bottom: 0;
+    margin-top: 14px;
+    width: 50%;
+}
+.payment-method-inps .need-consultation-inp:nth-child(2) label input, .payment-method-inps .need-consultation-inp:nth-child(4) label input{
+    border-left: unset;
+}
+
+.block-total-payment{
+    max-width: 450px;
+    width: 100%;
+    padding: 22px 0;
+}
+.block-total-payment ul{
+    padding-left: 30px;
+    width: 100%;
+
+}
+.block-total-payment ul li{
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.block-total-payment ul li strong{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 33px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.block-total-payment-re{
+    padding: 30px 0 30px 30px;
+    border-top: 1px solid #171717;
+    margin-top: 30px;
+}
+.total-payment-price{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.total-payment-price span{
+    font-family: 'Manrope';
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 25px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.total-payment-price strong{
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 33px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.block-total-payment-re button{
+    max-width: 100%;
+    margin-top: 30px;
+
+}
+
+
+.be-first-checkbox .radiobtn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 14px;
+    width: 14px;
+    border: 1px solid #171717;
+}
+
+.be-first-checkbox .checkcontainer input:checked ~ .radiobtn:after {
+    display: block;
+}
+.be-first-checkbox .checkcontainer .radiobtn:after {
+    left: 1px;
+    top: 1px;
+    width: 10px;
+    height: 10px;
+    border: unset;
+    border-width: unset;
+    transform: unset;
+    background: #B02929;
+}
+.be-first-checkbox .radiobtn:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+@media (max-width: 1300px){
+    .pages-basket .purchase-history-price {
+        margin-left: 150px;
+    }
+    .pages-basket .marg-for-mob-pers {
+        margin-left: 80px;
+    }
+    .pages-basket .purchase-history-price {
+        margin-top: 0;
+
+    }
+    .pages-basket .marg-for-mob-pers{
+        margin-top: 0;
+    }
+}
+@media (max-width: 1170px){
+    .payment-method {
+        padding: 20px;
+    }
+    .contact-details {
+        padding: 20px 20px 20px 0;
+    }
+    .block-total-payment {
+        padding: 20px 0;
+    }
+    .block-total-payment ul {
+        padding-left: 20px;
+    }
+    .block-total-payment-re {
+        padding: 20px 0 20px 20px;
+        margin-top: 20px;
+    }
+    .total-payment-price span {
+        font-size: 16px;
+        line-height: 22px;
+    }
+    .total-payment-price strong {
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .block-total-payment ul li strong {
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .payment-method strong {
+        margin-bottom: 15px;
+    }
+    .spos-dast {
+        margin-top: 15px;
+    }
+    .pages-basket .purchase-history-price {
+        margin-left: 60px;
+    }
+
+    .add-catalog-for-shop{
+        margin-left: 50px;
+    }
+    .pages-basket .marg-for-mob-pers {
+        margin-left: 40px;
+    }
+}
+@media (max-width: 991px){
+    .pages-basket .purchase-history-fr-flex {
+        align-items: center;
+    }
+    .basket-con-details {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .payment-method {
+        max-width: 368px;
+        border-bottom: 1px solid #171717;
+        border-right: unset;
+
+    }
+    .contact-details {
+        max-width: 370px;
+        border-bottom: 1px solid #171717;
+    }
+    .pages-favorites {
+        margin-bottom: 90px;
+    }
+    .pages-basket .marg-for-mob-pers {
+        margin-left: 0;
+    }
+    .pages-favorites-close {
+        right: 15px;
+        top: 15px;
+    }
+    .pages-basket .purchase-history-price {
+        margin-left: 0px;
+    }
+}
+@media (max-width: 767px){
+
+    .add-catalog-for-shop{
+        margin-left: 50px;
+    }
+    .contact-details {
+        max-width: 500px;
+        padding: 20px 0 0;
+        border-bottom: unset;
+    }
+    .payment-method {
+        max-width: 500px;
+        border: unset;
+        padding: 20px 0;
+    }
+    .block-total-payment-re {
+        padding: 20px 0 20px 0;
+    }
+    .block-total-payment ul {
+        padding-left: 0;
+    }
+    .block-total-payment {
+        max-width: 500px;
+    }
+}
+@media (max-width: 575px){
+    .card-count {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .pages-favorites {
+        margin-bottom: 60px;
+    }
+    .block-total-payment-re {
+        padding: 15px 0 15px 0;
+    }
+    .block-total-payment-re button {
+        margin-top: 20px;
+    }
+    .pages-basket .click-log-out {
+        margin-top: 20px;
+    }
+    .payment-method-inps .need-consultation-inp label input {
+        padding: 2px 5px 5px 10px;
+        font-size: 14px;
+    }
+    .grich-for-inp {
+        right: 10px;
+        top: 22px;
+        width: 15px;
+        height: 15px;
+    }
+    .add-catalog-for-shop {
+        margin: 13px 0;
+    }
+    .pages-favorites-close {
+        top: 0;
+
+    }
+}
+
+
+
+

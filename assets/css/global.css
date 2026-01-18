@@ -1,0 +1,692 @@
+.shooting-sport-tits{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #171717;
+    padding-bottom: 20px;
+}
+.shooting-sport-calendar{
+    display: flex;
+    align-items: center;
+}
+.shooting-sport-calendar img{
+    margin-right: 9px;
+}
+.shooting-sport-calendar span{
+    font-family: 'Manrope';
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    text-transform: uppercase;
+    color: #8C8C8C;
+}
+.shooting-sport{
+    padding-top: 30px;
+    max-width: 1145px;
+    width: 100%;
+    margin: 0 auto;
+}
+.shooting-sport-flex{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+}
+.shooting-sport strong{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 30px;
+    text-transform: uppercase;
+    color: #171717;
+    display: block;
+}
+.shooting-sport-story{
+    max-width: 557px;
+    width: 100%;
+}
+.shooting-sport-story p{
+    margin-top: 15px;
+}
+.shooting-sport-photo{
+    display: flex;
+    max-width: 558px;
+    width: 100%;
+}
+.shooting-sport-text>p{
+    margin-top: 30px;
+}
+.shooting-sport-marg{
+    margin-top: 60px;
+}
+.shooting-sport-marg p{
+    margin-top: 15px;
+}
+.shooting-sport-marg strong {
+    margin-top: 30px;
+}
+.pages-useful-article .useful-articles-box:nth-child(5), .useful-articles-box:nth-child(9), .useful-articles-box:nth-child(13), .useful-articles-box:nth-child(17), .useful-articles-box:nth-child(21), .useful-articles-box:nth-child(25){
+    border-left: unset;
+}
+.pages-useful-article .useful-articles-flex{
+    border-bottom: 1px solid #171717;
+}
+.pages-useful-article{
+    margin-bottom: 120px;
+}
+.res-fhehs .tarber-ejer {
+    margin: 0 auto;
+}
+.res-fhehs  .tarber-ejer ul {
+    display: flex;
+    align-items: center;
+    margin-left: 209px;
+}
+.video-reviesw-pages .Video-about-rel-photo{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 200px;
+}
+.video-reviesw-pages .Video-about-rel-photo img{
+    height: 100%;
+}
+.site-map-tits{
+    margin-bottom: 120px;
+}
+.site-map-tits h2{
+    border-bottom: 1px solid #171717;
+    padding-bottom: 30px;
+}
+.site-map-link{
+    margin-top: 30px;
+}
+.site-map-link a{
+    margin-top: 15px;
+    display: block;
+}
+.site-map-link>a{
+    text-decoration-line: underline;
+    text-transform: uppercase;
+    color: #171717;
+    transition: 0.3s;
+}
+.site-map-link>a:hover{
+    text-decoration-line: unset;
+}
+.site-map-link>a strong{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 30px;
+}
+.site-map-link>a span{
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19px;
+    font-family: 'Manrope';
+
+}
+.site-map-small>a{
+    margin-left: 24px;
+    font-family: 'Manrope';
+    font-weight: normal;
+    font-size: 16px;
+    line-height: 24px;
+    color: #171717;
+    position: relative;
+}
+.site-map-small>a:before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -24px;
+    width: 10px;
+    height: 1px;
+    background: #B02929;
+}
+.site-map-small ul{
+    padding-left: 40px;
+}
+.site-map-small ul li{
+    position: relative;
+    padding-left: 16px;
+}
+.site-map-small ul li:before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
+    width: 7px;
+    height: 1px;
+    background: #8C8C8C;
+}
+.site-map-small ul li a{
+    font-family: 'Manrope';
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: #8C8C8C;
+}
+
+.page-not-found{
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-bottom: 120px;
+}
+.page-not-found-photo{
+    max-width: 565px;
+    width: 100%;
+    display: flex;
+    position: relative;
+}
+.page-not-found-block{
+    border-left: 1px solid #171717;
+    padding-left: 30px;
+    margin-left: 109px;
+    position: relative;
+    z-index: 8;
+}
+.page-not-found-block p{
+    margin: 30px 0 50px;
+    max-width: 464px;
+}
+.page-not-found-block a{
+    max-width: 440px;
+    width: 100%;
+    height: 64px;
+    border: 1px solid #B02929;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    text-transform: uppercase;
+    color: #171717;
+    transition: 0.3s;
+}
+.page-not-found-block a:hover{
+    background: #B02929;
+    color: #FFFFFF;
+}
+.page-found-patron{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 251px;
+    width: 100%;
+}
+
+.pages-manufacturers{
+    margin-bottom: 120px;
+}
+.pages-manufacturers-info{
+    display: flex;
+    border-top: 1px solid #171717;
+    border-bottom: 1px solid #171717;
+    margin-top: 20px;
+    position: relative;
+}
+.products-by-manufac{
+    display: flex;
+    align-items: center;
+    max-width: 352px;
+    width: 100%;
+}
+.products-by-manufac span{
+    font-family: 'Oswald';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.manufacturers-se-all{
+    max-width: 146px;
+    width: 100%;
+    border-left: 1px solid #171717;
+    border-right: 1px solid #171717;
+}
+.manufacturers-se-all a{
+    width: 100%;
+    height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Oswald';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+}
+
+.manufacturers-se-all a:hover{
+    background: #B02929;
+    color: #FFFFFF;
+
+}
+
+.manufacturers-letters-for-mob{
+    display: none;
+}
+.pages-manufacturers-letters{
+    padding: 30px 20px 30px 30px;
+}
+.pages-manufacturers-letters ul + ul{
+    margin-top: 16px;
+}
+.pages-manufacturers-letters ul {
+    display: flex;
+    align-items: center;
+}
+.pages-manufacturers-letters ul li{
+    font-family: 'Oswald';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+    margin-right: 23px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.pages-manufacturers-letters ul li:last-child{
+    margin-right: 0;
+}
+.pages-manufacturers-letters ul li:hover{
+    color: #B02929;
+}
+.manufacturers-letters-logo{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 15px -15px 0;
+}
+.manufacturers-letters-logo .block-manufacturers-logo{
+    padding: 15px;
+    width: 16.666666%;
+}
+.manufacturers-letters-logo .block-manufacturers-logo strong{
+    text-align: center;
+    display: block;
+    margin-top: 10px;
+    font-family: 'Oswald';
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: #171717;
+}
+.pages-favorites{
+    margin-bottom: 120px;
+}
+.pages-favorites-min{
+    margin-top: 20px;
+
+}
+.pages-favorites-min .purchase-history-fr-flex{
+    border-top: 1px solid #171717;
+    padding: 15px 0;
+}
+.pages-favorites-min .purchase-history-fr-flex:last-child{
+    border-bottom: 1px solid #171717;
+
+}
+.pages-favorites-min .purchase-history-quantity {
+    margin-left: 86px;
+    margin-right: 25px;
+}
+.pages-favorites-carz{
+    display: flex;
+    align-items: center;
+    margin-left: 56px;
+}
+.pages-favorites-carz a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 64px;
+    border: 1px solid #171717;
+    transition: 0.3s;
+}
+.pages-favorites-carz a:hover{
+    background: #171717;
+}
+.pages-favorites-carz a:hover svg path{
+    fill: #FFFFFF;
+}
+.pages-favorites-carz a + a:hover svg path{
+    stroke: #FFFFFF;
+}
+.pages-favorites-close{
+    display: flex;
+    margin-left: 55px;
+}
+@media (max-width: 1400px){
+    .page-not-found-block {
+        margin-left: 30px;
+    }
+    .pages-favorites-min .purchase-history-quantity {
+        margin-left: 40px;
+    }
+    .pages-favorites-min .purchase-history-price {
+        margin-left: 50px;
+    }
+
+}
+@media (max-width: 1299px){
+    .page-not-found-photo {
+        max-width: 515px;
+    }
+    .pages-manufacturers-letters ul li {
+        margin-right: 17px;
+    }
+    .pages-favorites-min .pages-favorites-close {
+        margin-left: 20px;
+    }
+    .pages-favorites-min .pages-favorites-carz {
+        margin-left: 20px;
+    }
+    .pages-favorites-min .purchase-history-price {
+        margin-left: 30px;
+    }
+    .pages-favorites-min .pages-favorites-carz {
+        margin-left: 30px;
+        flex-direction: column;
+    }
+    .pages-favorites-min .purchase-history-price {
+        margin-left: 20px;
+    }
+    .pages-favorites-min .purchase-history-quantity {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+    .pages-favorites-min .purchase-product-name {
+        margin-left: 20px;
+        max-width: 170px;
+    }
+
+}
+@media (max-width: 1170px){
+    .page-not-found-photo {
+        max-width: 435px;
+    }
+    .page-not-found-block {
+        margin-left: 20px;
+        padding-left: 20px;
+    }
+    .page-found-patron {
+        max-width: 200px;
+    }
+    .manufacturers-letters-logo .block-manufacturers-logo {
+        width: 20%;
+        padding: 10px;
+    }
+    .manufacturers-letters-logo {
+        margin: 15px -10px 0;
+    }
+    .pages-manufacturers-letters {
+        padding: 20px 15px 20px 20px;
+    }
+    .pages-manufacturers-letters ul li {
+        margin-right: 15px;
+        font-size: 15px;
+        line-height: 22px;
+    }
+    .manufacturers-se-all a {
+        height: 100%;
+    }
+    .manufacturers-se-all {
+        max-width: 115px;
+    }
+    .products-by-manufac span {
+        font-size: 15px;
+        line-height: 22px;
+    }
+    .pages-manufacturers {
+        margin-bottom: 90px;
+    }
+    .video-reviesw-pages .Video-about-rel-photo img {
+        object-fit: cover;
+    }
+    .video-reviesw-pages .Video-about-rel-photo {
+        height: 160px;
+    }
+}
+@media (max-width: 991px){
+    .pages-useful-article .useful-articles-flex {
+        border-bottom: unset;
+    }
+    .shooting-sport-flex{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .shooting-sport-photo{
+        margin-top: 20px;
+    }
+    .shooting-sport-story {
+        max-width: 100%;
+    }
+    .shooting-sport-text>p {
+        margin-top: 20px;
+    }
+    .shooting-sport-marg {
+        margin-top: 30px;
+    }
+    .shooting-sport strong {
+        font-size: 16px;
+        line-height: 24px;
+        margin-top: 20px;
+    }
+    .pages-contact-main {
+        margin-bottom: 90px;
+    }
+    .res-fhehs .tarber-ejer ul {
+        margin-left: 0;
+    }
+    .res-fhehs .tarber-ejer {
+        margin: 20px 0 0;
+    }
+    .pages-useful-article {
+        margin-bottom: 90px;
+    }
+    .site-map-tits{
+        margin-bottom: 90px;
+    }
+    .site-map-tits h2 {
+        padding-bottom: 20px;
+    }
+    .site-map-link {
+        margin-top: 20px;
+    }
+    .page-found-patron{
+        display: none;
+    }
+    .page-not-found {
+        padding-bottom: 90px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .page-not-found-photo {
+        max-width: 565px;
+    }
+    .page-not-found-block {
+        margin-left: 0;
+        padding-left: 0;
+        text-align: center;
+        margin-top: 30px;
+        border-left: unset;
+        border-top: 1px solid #171717;
+        padding-top: 20px;
+    }
+    .page-not-found-block p {
+        margin: 20px 0 20px;
+    }
+
+    .pages-manufacturers-letters ul li {
+        margin-right: 14px;
+    }
+    .manufacturers-letters-logo .block-manufacturers-logo {
+        width: 25%;
+    }
+    .pages-favorites-min .pages-favorites-carz {
+        flex-direction: row;
+    }
+    .pages-favorites-min .purchase-history-fr-flex {
+        justify-content: space-between;
+    }
+    .pages-useful-article .useful-articles-box:nth-child(5), .useful-articles-box:nth-child(9), .useful-articles-box:nth-child(13), .useful-articles-box:nth-child(17), .useful-articles-box:nth-child(21), .useful-articles-box:nth-child(25){
+        border-left: 1px solid #171717;
+    }
+    .pages-manufacturers-info {
+        margin-top: 20px;
+        flex-wrap: wrap;
+    }
+    .products-by-manufac {
+        display: flex;
+        border-bottom: 1px solid #171717;
+        height: 101px;
+    }
+    .res-fhehs .tarber-ejer {
+        margin: 20px auto 0;
+    }
+
+    .manufacturers-se-all a {
+        height: 100px;
+    }
+    .manufacturers-se-all {
+        max-width: 146px;
+        border-bottom: 1px solid #171717;
+    }
+}
+@media (max-width: 767px){
+
+    .manufacturers-letters-logo .block-manufacturers-logo {
+        width: 33.333333%;
+    }
+
+    .pages-manufacturers-letters {
+        padding: 20px 15px 20px 0;
+    }
+    .pages-favorites-min .marg-for-mob-pers {
+        margin-top: 0;
+    }
+    .pages-favorites-min .pages-favorites-close {
+        margin-top: 25px;
+    }
+    .pages-favorites-min .pages-favorites-carz {
+        margin-left: 0;
+        width: 100%;
+    }
+    .pages-favorites-min .purchase-product-name {
+        max-width: 170px;
+    }
+    .pages-favorites-min .purchase-history-price {
+        margin-left: 0;
+    }
+    .pages-manufacturers-letters ul {
+        flex-wrap: wrap;
+    }
+}
+@media (max-width: 575px){
+
+    .site-map-tits{
+        margin-bottom: 60px;
+    }
+    .pages-contact-main {
+        margin-bottom: 60px;
+    }
+    .shooting-sport {
+        padding-top: 5px;
+    }
+    .shooting-sport-tits{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .shooting-sport-calendar{
+        margin-top: 20px;
+    }
+    .pages-useful-article {
+        margin-bottom: 60px;
+    }
+    .video-reviesw-pages .Video-about-rel-photo {
+        height: 160px;
+    }
+    .site-map-small>a {
+        margin-left: 20px;
+    }
+    .site-map-small>a:before {
+        top: 13px;
+        transform: unset;
+        left: -18px;
+    }
+    .site-map-small ul {
+        padding-left: 20px;
+    }
+    .site-map-link>a strong {
+        font-size: 16px;
+        line-height: 25px;
+    }
+    .site-map-link a {
+        margin-top: 10px;
+    }
+    .page-not-found-block p {
+        margin: 10px 0 20px;
+    }
+    .page-not-found-block {
+        margin-top: 20px;
+    }
+    .page-not-found {
+        padding-bottom: 60px;
+    }
+    .products-by-manufac {
+        height: 80px;
+        max-width: 100%;
+    }
+    .manufacturers-se-all a{
+        height: 80px;
+    }
+    .pages-manufacturers-info{
+        justify-content: center;
+    }
+
+    .manufacturers-letters-logo .block-manufacturers-logo {
+        width: 50%;
+    }
+    .pages-manufacturers {
+        margin-bottom: 60px;
+    }
+    .pages-favorites-min .purchase-history-price {
+        margin-left: 0;
+    }
+    .pages-favorites-min .marg-for-mob-pers {
+        margin-top: 20px;
+    }
+    .pages-favorites-min .pages-favorites-carz {
+        margin-top: 20px;
+    }
+    .pages-favorites-min .purchase-history-quantity {
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .pages-favorites-min .marg-for-mob-pers {
+        margin-top: 20px;
+        width: 100%;
+        margin-left: 0;
+    }
+    .pages-favorites-close {
+        top: 0;
+    }
+    .pages-favorites-min .purchase-product-name {
+        max-width: 150px;
+    }
+
+
+}
+@media (max-width: 370px){
+    .manufacturers-se-all {
+        max-width: 135px;
+    }
+}
